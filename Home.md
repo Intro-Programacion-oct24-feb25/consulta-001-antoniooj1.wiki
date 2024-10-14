@@ -24,4 +24,8 @@ Como contenedores en la nube, por ejemplo, los contenedores de AWS tienen muchas
 ![image](https://github.com/user-attachments/assets/3f4cb8c3-fe35-4d6a-a461-3f4731d3a555)
 
 **En resumen, docker proporciona una plataforma para pruebas y desarrollo permitiendo un trabajo consistente y reproducible.**
+### Bibliografia
+https://www.scalecomputing.com/resources/container-virtualization-explained
+
+https://www.redhat.com/es/topics/containers/what-is-docker
 
